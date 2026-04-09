@@ -1,0 +1,5 @@
+{
+  "name": "TrustScan",
+  "description": "AI-powered scam detection tool for messages, links, and transcripts.",
+  "requestFramePermissions": []
+}
